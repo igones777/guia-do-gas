@@ -4,7 +4,7 @@ Guia independente, sem vínculo com o Governo Federal. Os links de consulta, rev
 
 ## GitHub Pages
 
-Publique os arquivos na raiz da branch main. Em Settings → Pages, escolha Deploy from a branch, main e / (root). Não há compilação. Para testar localmente, use `python3 -m http.server 8080` e abra http://localhost:8080.
+Em Settings → Pages, selecione GitHub Actions. O fluxo pages.yml publica a página a cada envio à branch main. Para testar localmente, use `python3 -m http.server 8080` e abra http://localhost:8080.
 
 ## Entrada opcional pelo Google
 
