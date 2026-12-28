@@ -1,0 +1,36 @@
+[hidden]{display:none!important}
+body{background:#f8fafc}
+header{min-height:82px;gap:18px}
+nav{gap:22px;font-size:.95rem}
+.tools{margin-left:auto}
+button{background:transparent;border-radius:8px}
+button:hover{background:#e6efff}
+section{background:linear-gradient(105deg,#ebf7ff,#e3f3fe 54%);border:1px solid #d5eafa}
+article{width:52%}
+article p{max-width:460px}
+.btn{box-shadow:0 6px 15px #125ad623}
+aside div,dialog{background:white}
+aside div{transition:box-shadow .2s}
+aside div:hover{box-shadow:0 8px 25px #123c7312}
+aside a:hover,.btn:hover{text-decoration:underline}
+#account{border:1px solid #c4d6ed;background:white;padding:10px 16px;border-radius:30px;color:#164688}
+#account svg{width:19px;height:19px}
+dialog{color:inherit;width:min(440px,94%);padding:30px;border:0;border-radius:24px;box-shadow:0 20px 80px #001b4933}
+dialog::backdrop{background:#0b234d80}
+dialog button{margin-top:14px;justify-content:center;width:100%}
+#google{border:1px solid #b0bdce;padding:12px}
+#google svg{width:20px}
+#message{color:#913806;margin:10px 0}
+#uso{margin-top:20px}
+.guide{display:grid;grid-template-columns:1fr 1.55fr;gap:5%;background:#102e5a;color:white;border-radius:24px;padding:34px 4%}
+.guide p{color:#e1ecfa}
+.guide summary:hover{color:#ffda5d}
+.guide details{border-color:#36547b}
+.guide details:last-child{border:0}
+.guide svg:first-child{color:#86c6ff}
+.guide b{color:#c7e3ff}
+footer{display:flex;gap:20px;justify-content:space-between;align-items:center}
+footer button{color:#1454be;flex:none}
+:focus-visible{outline:3px solid #ec9f14;outline-offset:4px}
+@media(max-width:1060px){header{flex-wrap:wrap;padding:16px 0;gap:8px}#toggle{display:flex}nav{display:none;width:100%;order:5}nav.open{display:flex;flex-wrap:wrap}}
+@media(max-width:730px){.guide{display:block;padding:26px 6%}footer{display:block}footer button{margin-top:12px}article{width:100%}header{gap:5px}.tools{order:4;width:100%;justify-content:center;border-top:1px solid #dae2ef;margin-top:6px;padding-top:5px}#account{margin-left:auto;font-size:.87rem;padding:8px 10px}h1{font-size:clamp(2rem,10vw,3rem)}.brand{font-size:1.15rem}summary{font-size:1rem}header,main,footer{overflow-wrap:anywhere}aside{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,234 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guia do Gás | Gás do Povo</title>
+<style>
+@font-face{font-family:Nunito;src:url(font.woff2);font-weight:200 1000}
+*{box-sizing:border-box}body{margin:0;font:1rem/1.52 Nunito,sans-serif;color:#102e5a}header,main,footer{width:min(1140px,91%);margin:auto}header,nav,a,button,.tools,.brand,small,h2,summary{display:flex;align-items:center;gap:10px}header{min-height:90px;justify-content:space-between}a,button{color:inherit;font:inherit;text-decoration:none;font-weight:760;cursor:pointer}button{background:white;border:0;padding:6px}svg{width:1.4em;height:1.4em;flex:none}.brand{font-size:1.5rem;font-weight:925;letter-spacing:-.05em}.brand svg{background:#125adb;stroke:white;fill:#ffce27;border-radius:14px;padding:7px;width:44px;height:44px}nav{gap:clamp(15px,3vw,50px)}nav a:hover,summary:hover,button:hover{color:#155bd7}.tools{gap:2px;color:#1454be}.tools button:nth-child(2){font-size:.88rem;border-inline:1px solid #dae2ef;padding-inline:12px}#toggle{display:none}
+section{background:#e3f3fe;border-radius:28px;position:relative;overflow:hidden;padding:54px 5%}img{position:absolute;right:0;top:0;height:100%;width:53%;object-fit:contain;mask-image:linear-gradient(90deg,transparent,black 15%)}article{position:relative;width:55%}b{font-size:.81rem;text-transform:uppercase;letter-spacing:.1em;color:#1159bb;display:flex;align-items:center;gap:10px;font-weight:900}b:before{content:'';width:30px;height:4px;background:#ffbf00;border-radius:4px}h1{font-size:clamp(3rem,5vw,4.5rem);letter-spacing:-.055em;line-height:1.1;margin:15px 0 12px;font-weight:925}p{color:#415777;margin:0 0 24px}article p{font-size:1.16rem;max-width:440px}.btn{background:#105ada;color:white;width:fit-content;border-radius:13px;padding:15px 26px;font-weight:850;font-size:1.06rem}.btn:hover{background:#083eaa}small{margin-top:16px;font-size:.875rem;color:#395575;gap:7px}small svg{color:#087955}
+aside{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 45px}aside div{border:1px solid #d9e3ef;border-radius:21px;padding:30px 32px;box-shadow:0 5px 18px #153f7809;display:flex;flex-direction:column;align-items:start;--accent:#097453;--light:#dff7ed}aside div+div{--accent:#1559c8;--light:#e7f0ff}h2{font-size:1.62rem;letter-spacing:-.035em;font-weight:870;margin:0 0 16px;gap:15px;line-height:1.2}h2 svg{background:var(--light);color:var(--accent);padding:12px;border-radius:16px;width:54px;height:54px}aside a{color:var(--accent);margin-top:auto;font-weight:850;border:1.5px solid;border-radius:11px;padding:10px 20px}aside a:hover{background:var(--light)}details{border-bottom:1px solid #dee6ef}summary{font-size:1.08rem;font-weight:780;cursor:pointer;padding:19px 0;list-style:none}summary::-webkit-details-marker{display:none}summary svg:first-child{color:#125adb}summary svg:last-child{margin-left:auto}details[open] svg:last-child{transform:rotate(180deg)}footer{padding:32px 0;font-size:.92rem;color:#465d79}
+@media(max-width:950px){header{flex-wrap:wrap;padding:16px 0;min-height:74px}#toggle{display:flex}nav{display:none;order:3;width:100%;flex-direction:column;align-items:start;padding:12px}nav.open{display:flex}.tools{margin-left:auto}section{padding:36px 4%}aside div{padding:22px}}
+@media(max-width:730px){aside{grid-template-columns:1fr;gap:16px;margin:18px 0 32px}section{padding:28px 6% 0}article{width:100%}img{position:static;width:100%;display:block;max-height:240px;mask-image:linear-gradient(transparent,black 10%)}.brand{font-size:1.16rem;gap:5px}.brand svg{width:34px;height:34px}h1{font-size:2.65rem}article p{font-size:1.05rem;margin-bottom:18px}h2{font-size:1.34rem;gap:10px}.tools button{padding:4px}.tools button:nth-child(2){padding-inline:7px}header{gap:4px}.btn{width:100%;justify-content:center;padding:13px 6px}small{font-size:.81rem}h2 svg{width:45px;height:45px;padding:10px}}
+</style><link rel="stylesheet" href="style.css"><link rel="icon" href="flame.svg">
+<meta name="description" content="Guia independente para consultar o Gás do Povo, localizar revendas credenciadas e entender como usar o vale.">
+<header><a href="#" class="brand"><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-flame"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
+</svg>
+ Guia do Gás</a><nav id="links"><a href="#consulta">Benefício</a><a href="#revendas">Revendas</a><a href="#painel">Painel</a><a href="#uso">Como usar</a></nav><div class="tools"><button aria-label="Diminuir texto">A−</button><button aria-label="Restaurar tamanho do texto">100%</button><button aria-label="Aumentar texto">A+</button></div><button id="account" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-2a8 6 0 0 1 16 0v2"/></svg><span id="accountText">Minha conta</span></button><button id="toggle" aria-expanded="false" aria-label="Menu"><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-menu"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg>
+</button></header>
+<main><section id="consulta"><article><b>Guia independente • Não oficial</b><h1>Gás do Povo</h1><p>Consulte se sua família tem direito à recarga gratuita do botijão de 13 kg. Tenha em mãos o CPF do responsável familiar no Cadastro Único.</p>
+<a class="btn" href="https://gasdopovo.mds.gov.br/consulta"><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-search"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg>
+ Consultar benefício</a>
+<small><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-shield-check"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg>
+ Consulta gratuita em gasdopovo.mds.gov.br</small></article><img src="gas.png" alt="Botijão azul ao lado de um marcador de localização verde"></section>
+<aside><div id="revendas"><h2><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg>
+ Encontre uma revenda</h2><p>Busque revendas credenciadas perto de você pelo CEP ou selecione o estado, o município e o bairro no portal oficial.</p><a href="https://gasdopovo.mds.gov.br/credenciadas">Buscar revendas</a></div>
+<div id="painel"><h2><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-chart-column"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>
+ Painel do programa</h2><p>Acompanhe a cobertura por município, a quantidade de vales utilizados e os planos de atendimento do programa.</p><a href="https://gasdopovo.mds.gov.br/acompanhamento">Acessar painel</a></div></aside>
+<div class="guide"><div><b>Na revenda</b><h2 id="uso">Como usar o vale do Gás do Povo?</h2><p>Escolha uma das formas de validação disponíveis na revenda credenciada.</p></div><div>
+<details><summary><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-credit-card"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="20" height="14" x="2" y="5" rx="2" />
+  <line x1="2" x2="22" y1="10" y2="10" />
+  <path d="M6 14h2" />
+</svg>
+ Cartão Bolsa Família com chip <!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg>
+</summary><p>Leve o cartão com chip a uma revenda credenciada e informe que deseja usar o vale para a recarga. Digite a senha você mesmo na máquina.</p></details>
+<details><summary><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-credit-card"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="20" height="14" x="2" y="5" rx="2" />
+  <line x1="2" x2="22" y1="10" y2="10" />
+  <path d="M6 14h2" />
+</svg>
+ Cartão de débito da CAIXA <!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg>
+</summary><p>Apresente o cartão de débito da CAIXA do responsável familiar na revenda credenciada. Confirme o uso do vale na máquina com sua senha.</p></details>
+<details><summary><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-smartphone"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
+  <path d="M12 18h.01" />
+</svg>
+ CPF e código por SMS <!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg>
+</summary><p>Na revenda credenciada, informe o CPF do responsável familiar e use o código enviado ao celular cadastrado na CAIXA para validar a recarga. Nunca envie códigos por mensagem ou ligação.</p></details></div></div></main>
+<footer>Guia independente, sem vínculo com o Governo Federal. Este site não solicita CPF, senhas ou pagamentos.<button id="privacy">Privacidade</button></footer>
+<dialog id="panel" aria-labelledby="title"><h2 id="title">Minha conta no guia</h2><p id="intro">A entrada com Google ainda não está disponível. Todos os serviços oficiais podem ser acessados sem conta neste guia.</p>
+<button hidden id="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.2h6a5.1 5.1 0 0 1-2.2 3.3v2.8h3.6c2.1-2 3.2-4.7 3.2-8.1"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.6l-3.6-2.8c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23"/><path fill="#FBBC05" d="M5.7 14a7 7 0 0 1 0-4V7H2a11 11 0 0 0 0 10z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 3A6.7 6.7 0 0 1 12 5.4"/></svg>Entrar com Google</button>
+<button hidden id="logout">Sair da conta</button><div role="status" id="message"></div><button id="close">Voltar ao guia</button></dialog>
+<dialog id="policy" aria-labelledby="ptitle"><h2 id="ptitle">Privacidade</h2><p>Consultas, buscas e dados do programa ficam no portal do governo. Este guia não recebe o resultado da consulta.</p><p>Quando disponível, o login opcional usa o Google e o Firebase para identificar sua conta com nome, e-mail e identificador. A sessão fica nesta aba. O tamanho do texto fica neste navegador por conta e pode ser removido apagando os dados do site.</p><form method="dialog"><button>Fechar</button></form></dialog>
+<script type="module" src="conta.js"></script>
+<script>
+const [minus,reset,plus]=document.querySelectorAll('.tools button');
+let size=100,profile=null;
+window.applyProfile=uid=>{
+  profile=uid?'guia-gas:zoom:'+uid:null;
+  let value=100;
+  try{if(profile)value=Number(localStorage.getItem(profile))||100}catch{}
+  zoom(value);
+};
+function zoom(n){size=Math.min(150,Math.max(90,n));document.documentElement.style.fontSize=reset.textContent=size+'%';try{if(profile)localStorage.setItem(profile,String(size))}catch{}}
+minus.onclick=()=>zoom(size-10);plus.onclick=()=>zoom(size+10);reset.onclick=()=>zoom(100);
+const menu=document.querySelector('#toggle'),nav=document.querySelector('nav');
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+nav.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+</script></html>
