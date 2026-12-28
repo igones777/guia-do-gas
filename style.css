@@ -42,3 +42,10 @@ footer button{color:#1454be;flex:none}
 .help summary::after{content:"+";color:#087355;font-size:1.5rem;line-height:1}
 .help details[open] summary::after{content:"−"}
 .help a{color:#075d46;text-decoration:underline;width:fit-content;margin-bottom:20px}
+.apoio{display:grid;grid-template-columns:1fr 1.35fr;gap:14px;margin-top:20px}
+.apoio a{border:1px solid #1454be;color:#124da9;background:white;justify-content:center;padding:15px 12px;text-align:center;border-radius:13px;font-weight:820}
+.apoio a:hover{background:#e6efff}
+.apoio a:last-child{color:white;background:#087454;border-color:#087454}
+.apoio a:last-child:hover{background:#07533e}
+#orientacao{scroll-margin-top:40px}
+@media(max-width:730px){.apoio{grid-template-columns:1fr;gap:10px}}

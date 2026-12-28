@@ -76,8 +76,12 @@ aside{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 45px}asi
   <path d="m9 12 2 2 4-4" />
 </svg>
  Consulta gratuita em gasdopovo.mds.gov.br</small></article><img src="gas.png" alt="Botijão azul ao lado de um marcador de localização verde"></section>
+<div class="apoio">
+<a href="#orientacao" id="sem-acesso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 2v2"/></svg>Ainda não tenho acesso</a>
+<a href="https://wa.me/556140421552?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20quais%20s%C3%A3o%20os%20requisitos%20para%20participar%20do%20G%C3%A1s%20do%20Povo%20e%20como%20fa%C3%A7o%20para%20ter%20acesso%20ao%20benef%C3%ADcio." rel="noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4Z"/><path d="M7 10h10m-10 4h6"/></svg>Enviar mensagem ao MDS pelo WhatsApp</a>
+</div>
 <div class="help" role="region" aria-labelledby="orientacao">
-<h2 id="orientacao">Ainda não recebe o Gás do Povo?</h2>
+<h2 id="orientacao" tabindex="-1">Ainda não recebe o Gás do Povo?</h2>
 <p>O benefício é gratuito. Não pague taxas nem faça Pix para liberar o vale. A inscrição no Cadastro Único não garante a seleção da família.</p>
 <details><summary>Como conferir meu cadastro?</summary>
 <p>Consulte os dados da sua família e a data da última atualização no portal do Cadastro Único. Se houver mudanças na renda, no endereço ou na composição da família, procure o atendimento presencial.</p>
@@ -231,6 +235,10 @@ aside{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 45px}asi
 <dialog id="policy" aria-labelledby="ptitle"><h2 id="ptitle">Privacidade</h2><p>Consultas, buscas e dados do programa ficam no portal do governo. Este guia não recebe o resultado da consulta.</p><p>Quando disponível, o login opcional usa o Google e o Firebase para identificar sua conta com nome, e-mail e identificador. A sessão fica nesta aba. O tamanho do texto fica neste navegador por conta e pode ser removido apagando os dados do site.</p><form method="dialog"><button>Fechar</button></form></dialog>
 <script type="module" src="conta.js"></script>
 <script>
+document.getElementById('sem-acesso').addEventListener('click',()=>{
+  document.querySelector('.help details').open=true;
+  document.getElementById('orientacao').focus();
+});
 const [minus,reset,plus]=document.querySelectorAll('.tools button');
 let size=100,profile=null;
 window.applyProfile=uid=>{
