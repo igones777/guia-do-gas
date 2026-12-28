@@ -34,3 +34,11 @@ footer button{color:#1454be;flex:none}
 :focus-visible{outline:3px solid #ec9f14;outline-offset:4px}
 @media(max-width:1060px){header{flex-wrap:wrap;padding:16px 0;gap:8px}#toggle{display:flex}nav{display:none;width:100%;order:5}nav.open{display:flex;flex-wrap:wrap}}
 @media(max-width:730px){.guide{display:block;padding:26px 6%}footer{display:block}footer button{margin-top:12px}article{width:100%}header{gap:5px}.tools{order:4;width:100%;justify-content:center;border-top:1px solid #dae2ef;margin-top:6px;padding-top:5px}#account{margin-left:auto;font-size:.87rem;padding:8px 10px}h1{font-size:clamp(2rem,10vw,3rem)}.brand{font-size:1.15rem}summary{font-size:1rem}header,main,footer{overflow-wrap:anywhere}aside{grid-template-columns:minmax(0,1fr)}}
+.help{margin-top:26px;border:1px solid #c9e6db;background:#effbf6;border-radius:22px;padding:28px 4% 12px}
+.help h2{color:#075d46;margin-bottom:10px}
+.help p{max-width:84ch;margin-bottom:16px}
+.help details{border:0;border-top:1px solid #c9e6db}
+.help summary{justify-content:space-between;gap:16px;padding:16px 0}
+.help summary::after{content:"+";color:#087355;font-size:1.5rem;line-height:1}
+.help details[open] summary::after{content:"−"}
+.help a{color:#075d46;text-decoration:underline;width:fit-content;margin-bottom:20px}
