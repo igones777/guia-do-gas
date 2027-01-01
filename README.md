@@ -1,5 +1,10 @@
 # Guia do Gás
 
+## Visão geral do projeto — Igones
+
+Guia informativo independente com links oficiais para consultas sobre o programa de gás, sem cobrança ou coleta própria de CPF.
+
+
 Guia independente, sem vínculo com o Governo Federal. Os links de consulta, revendas e acompanhamento abrem o portal oficial do programa. Não há coleta de CPF ou cobrança.
 
 ## GitHub Pages
